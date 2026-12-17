@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NoTears - My Notes</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+<body>
+
+<h1>Welcome to NoTears</h1>
+<p>Your personal learning space.</p>
+
+<h2>My Notears</h2>
+
+{% for note in notes %}
+  <div>
+      <h3>{{ note.title}}</h3>
+      <p>{{ note.content }}</p>
+      <cmall>{{ note.created_at }}</cmall>
+  </div>
+{% empty %}
+  <p>No notes yet.</p>
+{% endfor %}
+</body>
+</html>
